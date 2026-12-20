@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BREAKOUT GLOBAL — NSE 2025-High Breakout Terminal</title>
+<meta name="description" content="Breakout Global: NSE stocks above 2025 high, near breakouts, top 20 strategy, stock picks and sector strength. Personal study snapshot.">
+<link rel="stylesheet" href="styles.css?v=1"></head>
+<body>
+<header class="top"><div class="brand"><span class="logo">↗</span><div><h1>BREAKOUT <span>GLOBAL</span></h1><p>NSE · Global Macro · 2025-High Breakouts</p></div></div>
+<div class="sync" id="sync">Sheet snapshot load ho raha hai…</div></header>
+<main>
+<section class="hero"><div class="gate" id="gate"></div><div class="counts" id="counts"></div>
+<div class="strip" id="strip"></div></section>
+<nav class="tabs"><a href="#top20">🏆 Top 20</a><a href="#picks">🎯 Picks</a><a href="#active">🚀 Active</a><a href="#near">👀 Near</a><a href="#sectors">🏭 Sectors</a></nav>
+<section id="top20" class="card"><h2>🏆 Top 20 Strategy</h2><p class="sub">Speed ke hisaab se ranked active breakouts</p><div id="top20List"></div></section>
+<section id="picks" class="card"><h2>🎯 Stock Picks</h2><p class="sub">Buy zone · Stop loss · Target — sheet ke hisaab se</p><div id="picksList"></div></section>
+<section id="active" class="card"><h2>🚀 Active Breakouts</h2><p class="sub">2025 high ke upar trading — early breakout pehle</p>
+<input id="search" type="search" placeholder="Symbol ya sector search karo…" autocomplete="off">
+<div class="chips"><button data-f="all" class="on">Sab</button><button data-f="day">Day gainers</button><button data-f="rs">RS 80+</button></div>
+<div id="activeList"></div></section>
+<section id="near" class="card"><h2>👀 Near Breakouts (&lt;3%)</h2><p class="sub">2025 high ke bilkul paas — trigger ke upar nazar rakho</p><div id="nearList"></div></section>
+<section id="sectors" class="card"><h2>🏭 Top Breakout Sectors</h2><div id="sectorList"></div>
+<h2 class="mt">📊 Sector Indices</h2><div id="indexList"></div></section>
+<section class="card"><h2>📋 Risk Rules</h2><ol id="rules" class="rules"></ol></section>
+<footer>BREAKOUT GLOBAL — personal study ke liye. Ye investment advice nahi hai; apni research karke hi decision lo. Data Google Sheet snapshot se hai, live price nahi.</footer>
+</main>
+<script src="app.js?v=1"></script></body></html>
